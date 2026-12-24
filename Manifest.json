@@ -1,0 +1,16 @@
+{
+  "name": "RotaCar — Caronas, Leilão & Encomendas",
+  "short_name": "RotaCar",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "./assets/rotacar-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
